@@ -12,11 +12,24 @@ function passos(){
         res.innerHTML = 'Impossivel contar'
     }
     else{
-        res.innerHTML = 'Contando:<br>'
-        for (inicio; inicio <= fim; inicio += passo){
-            res.innerHTML += `${inicio} 👟 `
+        if (inicio < fim){
+            res.innerHTML = 'Contando:<br>'
+            for (inicio; inicio <= fim; inicio += passo){
+                res.innerHTML += `${inicio} 👟 `
+            }
+            res.innerHTML += ' 🏁' 
         }
-        res.innerHTML += ' 🏁' 
+        else{
+            res.innerHTML = 'Contando:<br>'
+            if (passo < 0){
+                passo = (passo*-1)
+            }
+            for(inicio; inicio >= fim; inicio += (-passo)){
+                res.innerHTML += `${inicio} 👟 `
+            }
+            res.innerHTML += ' 🏁' 
+            
+        }
     }
 }
 
