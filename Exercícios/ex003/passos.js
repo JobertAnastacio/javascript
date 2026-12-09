@@ -4,7 +4,7 @@ function passos(){
     var passo = Number(document.querySelector('input#passo').value)
     var res = document.querySelector('p#txt')
     
-    if(passo == ''){
+    if(passo == '' || passo == 0){
         window.alert ('Numero de passos invalido considerando igual a 1')
         passo = 1
     }
