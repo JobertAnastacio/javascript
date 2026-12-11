@@ -38,5 +38,5 @@ function finalizar(){
     fim.innerHTML += `O maior valor informado foi ${maiorv}<br>`
     fim.innerHTML += `O menor valor informado foi ${menorv}<br>`
     fim.innerHTML += `A soma de todos os valores foi ${total}<br>`
-    fim.innerHTML += `A soma de todos os valores foi ${total/list.length}<br>`
+    fim.innerHTML += `A média dos valores foi ${total/list.length}<br>`
 }
